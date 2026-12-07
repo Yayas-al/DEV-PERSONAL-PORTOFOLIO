@@ -1,24 +1,24 @@
-import { LineChart, BarChart, Code2, Wrench } from 'lucide-react';
+import { TrendingUp, Megaphone, BarChart2, Palette } from 'lucide-react';
 
 export const skillCategories = [
     {
-        title: "Analysis",
-        icon: LineChart,
-        skills: ["Pandas", "NumPy", "MS Excel", "Spreadsheets"]
+        title: "Digital Marketing & SEO",
+        icon: TrendingUp,
+        skills: ["SEO", "Social Media Strategy", "Content Planning", "Lead Management", "Campaign Optimization"]
     },
     {
-        title: "Visualization",
-        icon: BarChart,
-        skills: ["Tableau", "Power BI", "Looker", "Seaborn", "Matplotlib"]
+        title: "Ads & Marketplace",
+        icon: Megaphone,
+        skills: ["Meta Ads", "Google Ads", "TikTok Ads Manager", "Google Business Profile", "Shopee Marketplace"]
     },
     {
-        title: "Programming",
-        icon: Code2,
-        skills: ["Python", "SQL"]
+        title: "Marketing & Analytics Tools",
+        icon: BarChart2,
+        skills: ["Ahrefs", "Social Blade", "CRM", "Notion", "Trello"]
     },
     {
-        title: "Tools",
-        icon: Wrench,
-        skills: ["SQL Server", "AWS", "Docker", "Git", "Jira", "Notion", "Google Workspace"]
+        title: "Design & Web",
+        icon: Palette,
+        skills: ["Figma (UI/UX & Social Media Design)", "WordPress", "Next.js", "TypeScript"]
     }
 ];

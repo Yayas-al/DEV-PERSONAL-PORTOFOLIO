@@ -6,8 +6,8 @@ export const Skills = () => {
             <div className="container mx-auto px-6">
                 <div className='animate-fade-in'>
                     <div className="mb-10 text-center md:text-left">
-                        <p className='text-sm font-bold text-muted-foreground uppercase tracking-widest mb-2'>Skill Set</p>
-                        <h2 className='text-3xl md:text-4xl font-black text-foreground'>Tools of the trade</h2>
+                        <p className='text-sm font-bold text-muted-foreground uppercase tracking-widest mb-2'>Skills & Tools</p>
+                        <h2 className='text-3xl md:text-4xl font-black text-foreground'>Marketing & Digital Stack</h2>
                     </div>
                     <div className='grid md:grid-cols-2 gap-6 relative z-10'>
                         {skillCategories.map((category, idx) => (

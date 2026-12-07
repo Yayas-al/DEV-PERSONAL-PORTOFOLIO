@@ -1,25 +1,25 @@
-import { Database, BarChart3, Users, Lightbulb } from "lucide-react";
+import { Target, BarChart3, Layers, Sparkles } from "lucide-react";
 
 const values = [
   {
-    icon: Database,
-    title: "Clean Data",
-    desc: "Transforming messy, fragmented datasets into structured, analysis-ready tables that tell a clear story.",
+    icon: Target,
+    title: "Paid Ads & SEO",
+    desc: "Building high-intent acquisition funnels across Meta Ads, Google Ads, TikTok Ads Manager, and SEO optimization.",
   },
   {
     icon: BarChart3,
-    title: "Sharp Analysis",
-    desc: "Going beyond surface-level numbers to uncover hidden patterns, anomalies, and actionable business insights.",
+    title: "Data-Driven Growth",
+    desc: "Combining an IT & Data background with Ahrefs, Social Blade, and CRM tracking to optimize campaign ROI.",
   },
   {
-    icon: Users,
-    title: "Collaboration",
-    desc: "Bridging the gap between technical findings and business stakeholders through clear, visual communication.",
+    icon: Layers,
+    title: "Web & Digital Touchpoints",
+    desc: "Designing and building high-converting websites and SaaS dashboards with Figma, WordPress, Next.js, and TypeScript.",
   },
   {
-    icon: Lightbulb,
-    title: "Continuous Growth",
-    desc: "Constantly learning new tools, techniques, and frameworks — every project is an opportunity to level up.",
+    icon: Sparkles,
+    title: "Content & Lead Ops",
+    desc: "Planning social media strategies, creating promotional visuals, and managing digital leads from first chat to conversion.",
   },
 ];
 
@@ -45,49 +45,47 @@ export const About = () => {
               className="font-serif font-black text-foreground leading-[1.08] tracking-[-0.03em]"
               style={{ fontSize: "clamp(2.4rem, 4.5vw, 3.8rem)" }}
             >
-              Turning raw data into{" "}
+              Turning digital systems into{" "}
               <em className="font-serif text-primary italic">
-                clear, actionable
+                measurable brand
               </em>
               <br />
-              business stories.
+              growth.
             </h2>
 
             {/* Lead intro — slightly larger, sets the tone */}
             <p className="text-[1.15rem] leading-[1.85] font-sans text-foreground/80">
-              Hi, I'm <span className="font-black text-foreground">Nuryasin (XINN)</span> — your data storyteller.
-              I turn complex, noisy datasets into clean, human stories. As an evolving
-              junior data analyst, I am highly passionate about uncovering hidden
-              insights and growing my skills through every small increment.
+              Hi, I'm <span className="font-black text-foreground">Nuryasin (XINN)</span> — a Digital Marketing
+              enthusiast with an IT & Data background. I combine technical skills in web development
+              and data management with hands-on marketing execution, currently expanding my expertise
+              through the <span className="font-bold text-foreground">Career Accelerator Bootcamp at Tempat Belajar</span>.
             </p>
 
             {/* Expertise block — with accent border for visual break */}
             <div className="pl-5 border-l-[3px] border-primary">
               <p className="text-[0.98rem] leading-[1.9] font-sans text-foreground/65">
-                My toolkit includes{" "}
-                <span className="font-bold text-foreground/85">SQL</span>,{" "}
-                <span className="font-bold text-foreground/85">Python</span>, and visualization
-                platforms like{" "}
-                <span className="font-bold text-foreground/85">Tableau</span> &{" "}
-                <span className="font-bold text-foreground/85">Power BI</span> — from building
-                ETL pipelines to crafting interactive dashboards. I combine analytical
-                rigor with a keen eye for storytelling and clarity.
+                My toolkit spans{" "}
+                <span className="font-bold text-foreground/85">SEO, Meta Ads, Google Ads, & TikTok Ads</span>, alongside{" "}
+                <span className="font-bold text-foreground/85">Ahrefs, CRM, & Notion</span> — backed by
+                hands-on web skills in{" "}
+                <span className="font-bold text-foreground/85">Figma, WordPress, & Next.js</span> to build
+                credible digital touchpoints that convert.
               </p>
             </div>
 
             {/* Closing — lighter, shorter */}
             <p className="text-[0.95rem] leading-[1.9] font-sans text-foreground/55">
-              When I'm not wrangling data, you'll find me exploring new analytical
-              techniques, contributing to open-source projects, or sharpening my
-              skills one dataset at a time.
+              When I'm not optimizing campaigns or planning content, you'll find me
+              designing landing pages, refining lead funnels, or exploring new growth
+              strategies.
             </p>
 
             {/* Quote card */}
             <div className="neo-card bg-secondary p-6">
               <p className="text-[1rem] leading-[1.8] font-serif italic text-foreground">
-                "My mission is to uncover insights that are not just numbers on a
-                screen, but truly meaningful narratives — stories that
-                stakeholders trust and teams can act on immediately."
+                "Great marketing isn't guesswork — it's the intersection of sharp
+                creative storytelling, reliable digital systems, and data-driven
+                execution."
               </p>
             </div>
           </div>

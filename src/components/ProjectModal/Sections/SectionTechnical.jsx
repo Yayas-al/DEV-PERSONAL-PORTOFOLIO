@@ -2,10 +2,6 @@ import { Code, Terminal, GitBranch, Layers, Cpu, ArrowRight } from "lucide-react
 import { renderDesc } from "./utils";
 
 export const SectionTechnical = ({ data, id }) => {
-
-  // Split description into paragraphs for card rendering
-  const paragraphs = (data.desc || "").split("\n").filter(Boolean);
-
   return (
     <div
       id={id}

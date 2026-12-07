@@ -3,17 +3,17 @@ import { Quote, ChevronLeft, ChevronRight } from "lucide-react";
 
 const testimonials = [
   {
-    text: "Working with XINN was a game-changer for our project. He delivered the data pipelines ahead of schedule with insights that set a new standard for our marketing strategy.",
+    text: "Working with XINN was a game-changer for our launch. He connected our website, lead tracking, and social media strategy into a cohesive funnel that drove consistent inquiries.",
     author: "Michael Rodriguez",
     role: "Product Manager, Tech Innovators",
   },
   {
-    text: "Nuryasin possesses a rare blend of technical expertise and business acumen. His dashboards didn't just show numbers; they told a compelling story that guided our quarterly objectives.",
+    text: "Nuryasin possesses a rare blend of technical expertise and marketing acumen. His dashboards and landing pages didn't just look sharp; they directly supported our campaign goals.",
     author: "Sarah Jenkins",
-    role: "Senior Data Scientist, Analytics Corp",
+    role: "Growth Lead, Digital Studio",
   },
   {
-    text: "I was incredibly impressed by his ability to clean and structure our messy datasets. The resulting clarity allowed us to identify revenue leaks we didn't even know existed.",
+    text: "I was incredibly impressed by his ability to organize our messy lead workflows and digital assets into clean, reliable systems that boosted team response speed.",
     author: "David Chen",
     role: "Operations Director, Growth Co",
   },

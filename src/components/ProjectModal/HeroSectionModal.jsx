@@ -1,6 +1,6 @@
 import { ExternalLink, Github } from "lucide-react";
 
-export const HeroSectionModal = ({ project }) => {
+export const HeroSectionModal = ({ project, onClose }) => {
   const badgeRaw = project.badgeText || project.stat || "Project • Details";
   const badgeLeft = badgeRaw.split("•")[0]?.trim();
   const badgeRight = badgeRaw.split("•")[1]?.trim();
@@ -41,14 +41,18 @@ export const HeroSectionModal = ({ project }) => {
         <div className="flex flex-wrap gap-3 pt-2">
           <a
             href={ctaUrl}
+            onClick={ctaUrl.startsWith("#") ? onClose : undefined}
+            target={ctaUrl.startsWith("#") ? undefined : "_blank"}
+            rel={ctaUrl.startsWith("#") ? undefined : "noreferrer"}
             className="px-7 py-3.5 rounded-xl bg-[#FFDE59] border-[2.5px] border-black shadow-[5px_5px_0_#000000] text-base font-black text-black hover:translate-x-[2px] hover:translate-y-[2px] transition-all hover:shadow-none inline-flex items-center justify-center"
           >
             {ctaText}
           </a>
           <a
             href={demoUrl}
-            target="_blank"
-            rel="noreferrer"
+            onClick={demoUrl.startsWith("#") ? onClose : undefined}
+            target={demoUrl.startsWith("#") ? undefined : "_blank"}
+            rel={demoUrl.startsWith("#") ? undefined : "noreferrer"}
             className="px-7 py-3.5 rounded-xl bg-white border-[2.5px] border-black shadow-[5px_5px_0_#000000] text-base font-black text-black hover:translate-x-[2px] hover:translate-y-[2px] transition-all hover:shadow-none inline-flex items-center justify-center gap-2"
           >
             {demoText} <ExternalLink size={18} strokeWidth={2.5} />

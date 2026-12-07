@@ -85,7 +85,7 @@ export const Navbar = () => {
                 setIsMobileMenuOpen(false);
                 scrollToContact();
               }}>
-                JUstContact
+                Contact Me
               </Button>
             </div>
           </div>

@@ -11,41 +11,6 @@ const iconMap = {
   Recommendation: Briefcase
 };
 
-const staticFeaturesMap = {
-  Insight: {
-    title: "Key Insights",
-    desc: "Menyajikan temuan paling berdampak dari analisis data — pola tersembunyi, anomali, dan peluang bisnis yang ditemukan selama eksplorasi."
-  },
-  Recommendation: {
-    title: "Rekomendasi Bisnis",
-    desc: "Menampilkan langkah-langkah aksi strategis yang disusun berdasarkan insight — rekomendasi konkret yang siap dieksekusi oleh tim bisnis."
-  },
-  Overview: {
-    title: "Data Overview",
-    desc: "Memberikan gambaran umum tentang sumber data, volume, dan cakupan dataset yang digunakan dalam proyek ini."
-  },
-  Analysis: {
-    title: "Exploratory Data Analysis (EDA)",
-    desc: "Menampilkan proses eksplorasi data — distribusi, korelasi, pola musiman, dan anomali yang ditemukan melalui analisis statistik."
-  },
-  Technical: {
-    title: "Technical Pipeline",
-    desc: "Menjelaskan arsitektur teknis yang digunakan — tools, pipeline, infrastruktur, dan alur kerja engineering di balik proyek."
-  },
-  Dashboard: {
-    title: "Dashboard & Visualization",
-    desc: "Demonstrasi interaktif dari dashboard analitik yang telah dibangun secara visual."
-  },
-  Problem: {
-    title: "Problem Statement",
-    desc: "Mendefinisikan akar permasalahan bisnis yang diselesaikan melalui pendekatan berbasis data."
-  },
-  Audit: {
-    title: "Data Quality Audit",
-    desc: "Laporan detail mengenai kualitas data mentah dan proses pembersihan data yang dilakukan."
-  }
-};
-
 export const FeaturesSectionModal = ({ project }) => {
   const steps = project.steps || [];
 
@@ -60,13 +25,16 @@ export const FeaturesSectionModal = ({ project }) => {
           <div className="flex flex-col space-y-8 sticky top-12 pb-10 md:pb-16">
             <div>
             <h2 className="text-4xl md:text-5xl font-serif font-black text-black leading-tight mb-6">
-              Unlock Our Fantastic Features!
+              {project.featuresHeading || "Case Study Breakdown"}
             </h2>
             <p className="text-base text-gray-800 font-medium leading-relaxed mb-8 pr-4">
-              Explore our dynamic and effective tools that make enhancing your project's performance effortless and enjoyable!
+              {project.featuresSubheading || "Click any card on the right to jump straight into that section of the project."}
             </p>
-            <button className="px-7 py-3 rounded-xl bg-[#FFDE59] border-[2.5px] border-black shadow-[4px_4px_0_#000000] text-sm font-black text-black hover:translate-x-[2px] hover:translate-y-[2px] transition-all cursor-pointer hover:shadow-none">
-              Learn More
+            <button
+              onClick={() => document.getElementById(`section-${steps[0]?.tag}`)?.scrollIntoView({ behavior: "smooth", block: "start" })}
+              className="px-7 py-3 rounded-xl bg-[#FFDE59] border-[2.5px] border-black shadow-[4px_4px_0_#000000] text-sm font-black text-black hover:translate-x-[2px] hover:translate-y-[2px] transition-all cursor-pointer hover:shadow-none"
+            >
+              Read Full Story
             </button>
           </div>
 
@@ -128,10 +96,10 @@ export const FeaturesSectionModal = ({ project }) => {
                 </div>
                 <div className="flex flex-col pt-1">
                   <h3 className="text-xl font-black text-black mb-2 transition-colors duration-300">
-                    {staticFeaturesMap[step.tag]?.title || step.title}
+                    {step.title}
                   </h3>
                   <p className={`text-sm font-medium leading-relaxed transition-colors duration-300 text-gray-600 group-hover:text-red-900/90`}>
-                    {staticFeaturesMap[step.tag]?.desc || step.desc}
+                    {step.summary || step.desc}
                   </p>
                 </div>
               </div>

@@ -1,16 +1,15 @@
 import { X } from "lucide-react";
 import { HeroSectionModal } from "./ProjectModal/HeroSectionModal";
 import { StatsSectionModal } from "./ProjectModal/StatsSectionModal";
-import { FeaturesSectionModal } from "./ProjectModal/FeaturesSectionModal";
-import { TechStackSectionModal } from "./ProjectModal/TechStackSectionModal";
-import { ProjectSectionModal } from "./ProjectModal/ProjectSectionModal";
+import { BespokeProjectBody } from "./ProjectModal/BespokeProjectBody";
+import { GallerySectionModal } from "./ProjectModal/GallerySectionModal";
 import { CtaSectionModal } from "./ProjectModal/CtaSectionModal";
 
 export const ProjectDetailModal = ({ project, onClose }) => {
   if (!project) return null;
 
   return (
-    <div className="fixed inset-0 z-[200] flex items-center justify-center p-4 md:p-6 animate-fade-in">
+    <div className="fixed inset-0 z-[200] flex items-center justify-center p-4 md:p-6">
       {/* Backdrop */}
       <div
         className="absolute inset-0 bg-black/40 backdrop-blur-sm cursor-pointer"
@@ -18,7 +17,7 @@ export const ProjectDetailModal = ({ project, onClose }) => {
       />
 
       {/* Modal Container */}
-      <div className="relative w-full max-w-[87.5rem] h-[90vh] bg-[#FDFBF0] border-[3px] border-black rounded-[2rem] shadow-[1.5rem_1.5rem_0_0_#000000] overflow-hidden flex flex-col">
+      <div className="relative w-full max-w-[87.5rem] h-[90vh] bg-[#FDFBF0] border-[3px] border-black rounded-[2rem] shadow-[1.5rem_1.5rem_0_0_#000000] overflow-hidden flex flex-col animate-modal-enter">
         {/* Close Button */}
         <button
           onClick={onClose}
@@ -32,20 +31,17 @@ export const ProjectDetailModal = ({ project, onClose }) => {
 
           {/* ── ZONE 1: Hero — keeps paddding ─────────────────────── */}
           <div className="px-10 md:px-16 py-12 md:py-14 bg-[#FDFBF0]">
-            <HeroSectionModal project={project} />
+            <HeroSectionModal project={project} onClose={onClose} />
             <StatsSectionModal project={project} />
           </div>
 
-          {/* ── ZONE 2: Features — edge-to-edge ───────────────────── */}
-          <FeaturesSectionModal project={project} />
+          {/* ── ZONE 2: Unique Bespoke Layout per Project ─────────── */}
+          <BespokeProjectBody project={project} />
 
-          {/* ── ZONE 3: Tech Stack — edge-to-edge ─────────────────── */}
-          <TechStackSectionModal project={project} />
+          {/* ── ZONE 3: Visual Gallery Carousel ───────────────────── */}
+          <GallerySectionModal key={project.id} project={project} />
 
-          {/* ── ZONE 4: Deep-Dive Sections — each full-bleed ──────── */}
-          <ProjectSectionModal project={project} />
-
-          {/* ── ZONE 5: CTA / Let's Connect — dark footer ──────────── */}
+          {/* ── ZONE 4: CTA / Let's Connect — dark footer ──────────── */}
           <CtaSectionModal />
 
         </div>

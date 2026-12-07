@@ -38,15 +38,15 @@ export const CtaSectionModal = () => (
         className="font-serif font-black text-white leading-[1.05] tracking-[-0.03em] max-w-2xl"
         style={{ fontSize: "clamp(2.2rem, 5vw, 4rem)" }}
       >
-        Have a data story
+        Ready to scale your
         <br />
-        to tell?
+        brand growth?
       </h2>
 
       {/* Subtitle */}
       <p className="mt-6 text-[1.05rem] leading-relaxed text-white/60 max-w-lg font-sans">
-        Whether you need a full-time analyst, a project consultant, or
-        just want to talk shop about data — I'm always happy to connect.
+        Whether you need a digital marketer, a landing page &amp; funnel builder, or
+        want to discuss SEO and paid ads — I'm always happy to connect.
       </p>
 
       {/* CTA Buttons */}

@@ -1,32 +1,41 @@
-import { GraduationCap, Award, Briefcase } from "lucide-react";
+import { GraduationCap, Megaphone, Briefcase } from "lucide-react";
 
 const experiences = [
   {
-    icon: GraduationCap,
-    period: "2022",
-    label: "Studi Independen",
-    title: "AI Mastery — Orbit Future Academy",
-    company: "Orbit Future Academy (OFA)",
-    desc: "Membangun chatbot sekretaris kesehatan bernama CHESA menggunakan teknik NLP dan deep learning. Program mencakup 9 mata kuliah intensif mulai dari logika AI, pemrograman Python, hingga computer vision — selesai dengan IPK 3.70.",
-    tools: ["Python", "Deep Learning", "NLP", "Computer Vision", "Reinforcement Learning"],
+    icon: Megaphone,
+    period: "2026 — Present",
+    label: "Work Experience",
+    title: "Digital Marketing & Operations Lead",
+    company: "Navo Lab Academy — Malang (Remote)",
+    desc: "Planned and executed social media strategy and visual designs to grow brand awareness and attract prospective students. Managed incoming digital leads from initial chat to enrollment, designed and built the company website (UI/UX & front-end) for paid ads touchpoints, and developed an internal class & financial dashboard.",
+    tools: ["Social Media Strategy", "Lead Management", "Figma", "Next.js", "TypeScript", "Supabase"],
   },
   {
-    icon: Award,
-    period: "2023",
+    icon: GraduationCap,
+    period: "2026 — Present",
     label: "Bootcamp",
-    title: "FGA Digital Talent — Data Science",
-    company: "Kominfo × Digitalent",
-    desc: "Membangun model klasifikasi dalam pelatihan intensif 154 jam. Kurikulum mencakup SQL, statistika, data visualization, Python, preprocessing, hingga machine learning — seluruhnya berbasis studi kasus nyata.",
-    tools: ["Python", "SQL", "Statistics", "Machine Learning", "Data Visualization"],
+    title: "Career Accelerator Digital Marketing Bootcamp",
+    company: "Tempat Belajar — Online",
+    desc: "Intensive hands-on training in SEO, Paid Ads (Meta Ads, Google Ads, TikTok Ads), Social Media Strategy, and Content Planning — bridging data-driven insights with measurable campaign execution.",
+    tools: ["SEO", "Meta Ads", "Google Ads", "TikTok Ads", "Content Planning", "Ahrefs"],
+  },
+  {
+    icon: Briefcase,
+    period: "2026 — Present",
+    label: "Work Experience",
+    title: "IT End User Support",
+    company: "PT. Indesso Aroma — Purwokerto",
+    desc: "Resolved 20+ monthly IT support tickets, collaborated with the Network Team on daily network operations, performed scheduled 6-month IT device inspections, and administered an IT device borrowing portal to streamline equipment tracking.",
+    tools: ["IT Support", "Network Operations", "Asset Portal", "Troubleshooting"],
   },
   {
     icon: Briefcase,
     period: "2024 — 2025",
     label: "Work Experience",
-    title: "IT Staff",
-    company: "PT Dian Bayu Tribuana",
-    desc: "Merancang dan membangun system ticketing serta digital asset database dengan arsitektur relational database. Mengotomasi alur kerja operasional dan mendigitalkan manajemen aset perusahaan dari proses manual.",
-    tools: ["Notion", "Excel", "Relational Database"],
+    title: "IT Support Specialist",
+    company: "Damessa Family Dental Care (PT. Dian Bayu Tribuana) — Kota Bekasi",
+    desc: "Managed 50+ monthly tickets with 95% SLA compliance (cutting resolution time from 4h to 1h) across 19 branches. Architected a 2,000+ item digital asset database in Notion, built an internal ticketing system (80% migration from WhatsApp, +75% coordination efficiency), and managed Google Workspace, VPS, WordPress, and corporate social media assets.",
+    tools: ["Notion", "Google Workspace", "WordPress", "VPS", "Ticketing System", "CRM"],
   },
 ];
 
@@ -50,8 +59,8 @@ export const Experience = () => {
             <em className="font-serif text-primary italic">speaks volumes.</em>
           </h2>
           <p className="text-base text-muted-foreground max-w-xl leading-relaxed">
-            A timeline of my professional growth — from intensive bootcamps to
-            hands-on industry experience, every step sharpened my analytical edge.
+            A timeline of my professional journey — from IT systems & operations
+            to hands-on digital marketing execution and growth strategy.
           </p>
         </div>
 

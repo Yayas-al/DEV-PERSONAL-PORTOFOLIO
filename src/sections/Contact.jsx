@@ -73,17 +73,17 @@ export const Contact = () => {
             Contact Me
           </h2>
           <p className="text-[1.05rem] text-muted-foreground font-medium mb-12 max-w-md leading-relaxed">
-            Tell me a little bit about who you are, and let's discover how my data 
-            skills can bring value to your team.
+            Tell me a little bit about your brand or campaign goals, and let's
+            explore how my digital marketing & technical skills can drive growth for your team.
           </p>
 
           <h3 className="font-serif text-xl font-bold text-foreground mb-4">
             Talk to me today
           </h3>
           <ol className="list-decimal list-outside ml-5 text-base font-medium text-muted-foreground flex flex-col gap-3 mb-12 max-w-md">
-            <li className="pl-2">Understanding how my analytical capabilities may fulfill your needs</li>
-            <li className="pl-2">Discover the pipelines and get answers to your data questions</li>
-            <li className="pl-2">Get a customized consultation</li>
+            <li className="pl-2">Align on your SEO, Paid Ads, or Social Media growth targets</li>
+            <li className="pl-2">Build high-converting landing pages & lead management workflows</li>
+            <li className="pl-2">Get a data-driven digital marketing execution plan</li>
           </ol>
 
           <h3 className="font-serif text-xl font-bold text-foreground mb-6">
@@ -96,7 +96,7 @@ export const Contact = () => {
                 <MapPin size={20} strokeWidth={2.5} className="text-foreground" />
               </div>
               <span className="text-[0.95rem] font-bold text-foreground font-mono">
-                Purbalingga, Indonesia
+                Purwokerto, Indonesia
               </span>
             </div>
 
