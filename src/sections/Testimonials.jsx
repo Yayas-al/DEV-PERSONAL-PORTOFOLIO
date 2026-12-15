@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import { Quote, ChevronLeft, ChevronRight } from "lucide-react";
 
@@ -59,7 +61,7 @@ export const Testimonials = () => {
 
             {/* Testimonial Text */}
             <p className="text-lg md:text-2xl font-serif text-foreground leading-relaxed mt-6 mb-10 max-w-3xl mx-auto italic">
-              "{testimonials[currentIndex].text}"
+              &ldquo;{testimonials[currentIndex].text}&rdquo;
             </p>
 
             {/* Author Info */}

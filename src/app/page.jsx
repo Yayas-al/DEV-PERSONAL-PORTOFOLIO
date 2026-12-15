@@ -7,7 +7,7 @@ import { Experience } from "@/sections/Experience";
 import { Testimonials } from "@/sections/Testimonials";
 import { Contact } from "@/sections/Contact";
 
-function App() {
+export default function HomePage() {
   return (
     <div className="min-h-screen overflow-x-hidden">
       <Navbar />
@@ -23,5 +23,3 @@ function App() {
     </div>
   );
 }
-
-export default App;

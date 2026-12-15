@@ -55,7 +55,7 @@ export const About = () => {
 
             {/* Lead intro — slightly larger, sets the tone */}
             <p className="text-[1.15rem] leading-[1.85] font-sans text-foreground/80">
-              Hi, I'm <span className="font-black text-foreground">Nuryasin (XINN)</span> — a Digital Marketing
+              Hi, I&apos;m <span className="font-black text-foreground">Nuryasin (XINN)</span> — a Digital Marketing
               enthusiast with an IT & Data background. I combine technical skills in web development
               and data management with hands-on marketing execution, currently expanding my expertise
               through the <span className="font-bold text-foreground">Career Accelerator Bootcamp at Tempat Belajar</span>.
@@ -75,7 +75,7 @@ export const About = () => {
 
             {/* Closing — lighter, shorter */}
             <p className="text-[0.95rem] leading-[1.9] font-sans text-foreground/55">
-              When I'm not optimizing campaigns or planning content, you'll find me
+              When I&apos;m not optimizing campaigns or planning content, you&apos;ll find me
               designing landing pages, refining lead funnels, or exploring new growth
               strategies.
             </p>
@@ -83,9 +83,9 @@ export const About = () => {
             {/* Quote card */}
             <div className="neo-card bg-secondary p-6">
               <p className="text-[1rem] leading-[1.8] font-serif italic text-foreground">
-                "Great marketing isn't guesswork — it's the intersection of sharp
+                &ldquo;Great marketing isn&apos;t guesswork — it&apos;s the intersection of sharp
                 creative storytelling, reliable digital systems, and data-driven
-                execution."
+                execution.&rdquo;
               </p>
             </div>
           </div>

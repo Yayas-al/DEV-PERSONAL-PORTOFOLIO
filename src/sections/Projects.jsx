@@ -1,3 +1,5 @@
+"use client";
+
 import { ExternalLink, Github, ArrowRight } from "lucide-react";
 import { useState } from "react";
 import { ProjectDetailModal } from "../components/ProjectDetailModal";
@@ -108,7 +110,7 @@ export const Projects = () => {
       </section>
 
       {selectedProject && (
-        <ProjectDetailModal project={selectedProject} onClose={() => setSelectedProject(null)} />
+        <ProjectDetailModal key={selectedProject.id} project={selectedProject} onClose={() => setSelectedProject(null)} />
       )}
     </>
   );

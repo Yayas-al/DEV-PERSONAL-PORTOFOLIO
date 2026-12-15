@@ -26,7 +26,7 @@ RUN adduser -D -H -u 1001 -s /sbin/nologin webuser
 RUN mkdir -p /app/www
 
 # Copy built assets from build stage
-COPY --from=build /app/dist /app/www
+COPY --from=build /app/out /app/www
 
 # Copy nginx config template
 COPY nginx.conf /etc/nginx/templates/default.conf.template

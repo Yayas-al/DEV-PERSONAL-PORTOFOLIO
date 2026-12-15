@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import { Mail, Phone, MapPin, Send, MessageCircle } from "lucide-react";
 
@@ -73,7 +75,7 @@ export const Contact = () => {
             Contact Me
           </h2>
           <p className="text-[1.05rem] text-muted-foreground font-medium mb-12 max-w-md leading-relaxed">
-            Tell me a little bit about your brand or campaign goals, and let's
+            Tell me a little bit about your brand or campaign goals, and let&apos;s
             explore how my digital marketing & technical skills can drive growth for your team.
           </p>
 
@@ -87,7 +89,7 @@ export const Contact = () => {
           </ol>
 
           <h3 className="font-serif text-xl font-bold text-foreground mb-6">
-            Find Me Let's Connect
+            Find Me Let&apos;s Connect
           </h3>
           <div className="flex flex-col gap-5">
             {/* Location */}
